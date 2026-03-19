@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <!-- Título que aparece na aba do navegador -->
+  <title>João Lucas Borges | Portfólio</title>
+
+  <!-- Conexão com o arquivo CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Menu de navegação (fixo no topo) -->
+<header>
+  <nav>
+    <!-- Links que levam para seções da página -->
+    <a href="#sobre">Sobre mim</a>
+    <a href="#formacao">Formação</a>
+    <a href="#portfolio">Portfólio</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<!-- Seção SOBRE -->
+<section id="sobre">
+  <h1>Sobre Mim</h1>
+<p>
+  Meu nome é João Lucas Borges, sou profissional de Tecnologia da Informação com experiência em suporte técnico, monitoramento de sistemas e análise de incidentes em ambientes corporativos de grande porte.
+</p>
+
+<p>
+  Atuei em empresas como Vale e Chanel, com foco em identificação de causa raiz, resolução de falhas críticas e integração de sistemas.
+</p>
+
+<p>
+  Possuo conhecimento em SQL, análise de logs, microserviços e ferramentas como Oracle, ServiceNow, Zabbix e Grafana, além de experiência em ambientes NOC/SOC.
+</p>
+
+<p>
+  Busco oportunidades para evoluir na área de tecnologia e contribuir com soluções eficientes e de alto impacto.
+</p>
+
+<!-- Subtópico -->
+  <h2>Habilidades Técnicas</h2>
+  <ul>
+    <li>Redes: LAN/WAN, VPN, Firewall</li>
+    <li>Banco de dados: SQL (Oracle)</li>
+    <li>Monitoramento: Zabbix, Grafana</li>
+    <li>Ferramentas: ServiceNow</li>
+  </ul>
+
+  <!-- Subtópico -->
+  <h2>Experiência Profissional</h2>
+  <ul>
+    <li>Beltis – Analista de Suporte em TI</li>
+    <li>Algar TI – Analista de Redes (NOC)</li>
+    <li>Callink – Auditoria e Suporte ao Cliente</li>
+  </ul>
+
+</section>
+
+<!-- Seção FORMAÇÃO -->
+<section id="formacao">
+  <h1>Formação</h1>
+  <p>Estou cursando ADS pela UNINTER</p>
+</section>
+
+<!-- Seção PORTFÓLIO -->
+<section id="portfolio">
+  <h1>Portfólio</h1>
+
+  <!-- Card de projeto -->
+  <div class="card">
+    <h3>Script de Automação em Python</h3>
+    <p>Script desenvolvido para automação de tarefas e análise de dados.</p>
+
+    <a href="https://github.com/joaolucasjimmy112-afk/script-de-automa-o-" target="_blank">
+    Ver projeto no GitHub
+  </a>
+
+  </div>
+
+</section>
+
+<!-- Seção CONTATO -->
+<section id="contato">
+  <h1>📧 Entre em Contato</h1>
+
+  <p class="descricao">
+    Deixe seu email para que eu entre em contato ou me mande uma mensagem.
+  </p>
+
+  <!-- Formulário com validação via JavaScript -->
+  <form class="form-contato" id="form">
+    <input type="text" id="nome" placeholder="Nome">
+    <input type="email" id="email" placeholder="Email">
+    <textarea id="mensagem" placeholder="Mensagem"></textarea>
+
+    <button type="submit">Enviar</button>
+  </form>
+
+  <!-- Mensagem de sucesso -->
+  <p id="msg"></p>
+</section>
+
+<!-- Conexão com o JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
